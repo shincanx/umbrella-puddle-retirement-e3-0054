@@ -23,6 +23,13 @@ only the Python standard library. Revision note: the sentence was kept
 at exactly 142 characters, long enough for the grievance history to
 land, short enough that the retirement punchline still arrives like a
 door closing rather than a speech.
+
+Second revision, thinking about the lobby detail: being shaken dry
+indoors is the umbrella's least dignified recurring duty, performed
+in front of coworkers, security guards, and a wet-floor sign. Naming
+that ritual is what earns the word honest in the exit; without the
+lobby, early retirement would sound lazy, but with it, the puddle's
+offer reads like the first fair contract the umbrella was ever handed.
 """
 
 import os
